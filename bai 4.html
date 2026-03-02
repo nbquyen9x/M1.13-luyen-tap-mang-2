@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>bài 4</title>
+</head>
+<body>
+
+<script>
+
+    let str = prompt("Nhập vào một chuỗi:");
+    // Dùng trim() để bỏ khoảng trắng thừa 2 đầu, sau đó split() theo khoảng trắng
+    let words = str.trim().split(/\s+/);
+
+    // Nếu chuỗi rỗng thì trả về 0, ngược lại trả về độ dài mảng từ
+    let count = str.trim() === "" ? 0 : words.length;
+
+    document.write("Số từ trong chuỗi là: " + count);
+
+</script>
+
+</body>
+</html>

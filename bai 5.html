@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>bài 5</title>
+</head>
+<body>
+
+<script>
+
+  let str1 = prompt("Nhập chuỗi thứ nhất:");
+  let str2 = prompt("Nhập chuỗi thứ hai:");
+
+  let giongNhau = true;
+
+  if (str1.length !== str2.length) {
+    giongNhau = false;
+  } else {
+    for (let i = 0; i < str1.length; i++) {
+      if (str1[i] !== str2[i]) {
+        giongNhau = false;
+        break;
+      }
+    }
+  }
+
+  if (giongNhau) {
+    document.write("Hai chuỗi giống nhau.");
+  } else {
+    document.write("Hai chuỗi khác nhau.");
+  }
+</script>
+
+
+</body>
+</html>
